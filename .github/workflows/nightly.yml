@@ -51,12 +51,12 @@ jobs:
         id: setup-terraform
         if: matrix.cli == 'terraform'
         with:
-          terraform_version: "1.17.1"
+          terraform_version: "1.17.3"
           terraform_wrapper: false
       - uses: opentofu/setup-opentofu@a1320f892987e89d278cc92dc5adc984fb93aca4  # v2.0.2
         if: matrix.cli == 'tofu'
         with:
-          tofu_version: "1.13.9"
+          tofu_version: "1.13.11"
           tofu_wrapper: false
       - name: demo
         env:
